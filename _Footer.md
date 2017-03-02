@@ -1,1 +1,0 @@
-Do you have any question? Just open an issue!
