@@ -1,6 +1,3 @@
-FAQ
--
-
 * **How can I test large amount of data from a mocked request like a JSON file?**
 
    Have a view into _/data/src/test/_ `MockResponseDispatcher` class and see how it is handled.
